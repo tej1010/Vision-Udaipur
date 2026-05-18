@@ -1,0 +1,8 @@
+{
+  "name": "The Vision Coaching Centre",
+  "description": "Premium coaching institute in Udaipur for SSC, Railway, Bank, REET, and NDA preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
